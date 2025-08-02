@@ -1,0 +1,226 @@
+table 'Hospital ER_Data'
+	lineageTag: 8d5ac561-b988-45e2-bb54-dbad136d9f54
+
+	measure 'No of patient' = DISTINCTCOUNT('Hospital ER_Data'[Patient Id])
+		formatString: 0
+		lineageTag: 9b71008c-0c3e-4fa8-b101-1e9c641e696e
+
+	measure 'Avg Wait Time' = FORMAT(AVERAGE('Hospital ER_Data'[Patient Waittime]),"0.0") & " " & "Min"
+		lineageTag: 45d87843-f453-43d3-904e-49d4d5adf5f2
+
+	measure 'Satisfaction Score' = AVERAGE('Hospital ER_Data'[Patient Satisfaction Score])
+		lineageTag: 79af01ba-65bb-46ac-9ada-973df18168cc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'No of patients Referred' = CALCULATE(COUNTROWS('Hospital ER_Data'),'Hospital ER_Data'[Department Referral]<>"None")
+		formatString: 0
+		lineageTag: e51c3583-c8f5-45ea-9d0c-a1e039610d97
+
+	column 'Patient Id'
+		dataType: string
+		lineageTag: 4cb54db8-fba6-450b-a3f6-612d719e671b
+		summarizeBy: none
+		sourceColumn: Patient Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Admission Date'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d5055fee-a1e1-458c-8029-01b5fbedb0ea
+		summarizeBy: none
+		sourceColumn: Patient Admission Date
+
+		variation Variation
+			isDefault
+			relationship: 3b1f87ba-f3c0-43b3-b436-6f7fb0153477
+			defaultHierarchy: LocalDateTable_ce58e918-6934-4167-9eda-8db75f172a39.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient First Inital'
+		dataType: string
+		lineageTag: 9c12538c-50b7-4d62-a308-5b54a2f58d07
+		summarizeBy: none
+		sourceColumn: Patient First Inital
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Last Name'
+		dataType: string
+		lineageTag: 8e31cf57-5b3b-4cf1-8423-00fa41234492
+		summarizeBy: none
+		sourceColumn: Patient Last Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Gender'
+		dataType: string
+		lineageTag: 7e29962e-be8d-4926-ac34-1fd1a02ad8bf
+		summarizeBy: none
+		sourceColumn: Patient Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Age'
+		dataType: int64
+		formatString: 0
+		lineageTag: a75e8a53-6f1e-45bd-96da-5b69a29af082
+		summarizeBy: sum
+		sourceColumn: Patient Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Race'
+		dataType: string
+		lineageTag: b6579d27-5cdc-4f97-b189-650faabab733
+		summarizeBy: none
+		sourceColumn: Patient Race
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Department Referral'
+		dataType: string
+		lineageTag: 16c0bca7-bb33-4459-b327-a4185da64518
+		summarizeBy: none
+		sourceColumn: Department Referral
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Admission Flag'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 9e7b251a-0489-4676-b75a-e118822fa83c
+		summarizeBy: none
+		sourceColumn: Patient Admission Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Satisfaction Score'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3eba3881-2cad-4cee-bc78-599995c15b79
+		summarizeBy: sum
+		sourceColumn: Patient Satisfaction Score
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Waittime'
+		dataType: int64
+		formatString: 0
+		lineageTag: 66f7069a-eff3-4004-b894-6754548d37a8
+		summarizeBy: sum
+		sourceColumn: Patient Waittime
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patients CM'
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f5966c2-98c5-45f5-853e-bd561087767b
+		summarizeBy: sum
+		sourceColumn: Patients CM
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Patient Full Name'
+		dataType: string
+		lineageTag: 97484d6d-0815-4cc1-945d-73a6a4384ebc
+		summarizeBy: none
+		sourceColumn: Patient Full Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pateint Admin Date' = DATE(YEAR('Hospital ER_Data'[Patient Admission Date]),MONTH('Hospital ER_Data'[Patient Admission Date]),DAY('Hospital ER_Data'[Patient Admission Date]))
+		formatString: Long Date
+		lineageTag: be1810bd-d065-40e0-b618-941a3effd2ff
+		summarizeBy: none
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Admission Status' = IF('Hospital ER_Data'[Patient Admission Flag]=TRUE,"Admitted","Not Admitted")
+		lineageTag: 4df6ba81-4f4d-4773-bc94-461d8c8bb104
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Age Group' = ```
+			
+			SWITCH(
+			TRUE(),
+			'Hospital ER_Data'[Patient Age]>=100,"100+",
+			'Hospital ER_Data'[Patient Age]>=90,"90-99",
+			'Hospital ER_Data'[Patient Age]>=80,"80-89",
+			'Hospital ER_Data'[Patient Age]>=70,"70-79",
+			'Hospital ER_Data'[Patient Age]>=60,"60-69", 
+			'Hospital ER_Data'[Patient Age]>=50,"50-59", 
+			'Hospital ER_Data'[Patient Age]>=40,"40-49",
+			'Hospital ER_Data'[Patient Age]>=30,"30-39", 
+			'Hospital ER_Data'[Patient Age]>=20,"20-29", 
+			'Hospital ER_Data'[Patient Age]>=10,"10-19",
+			"0-9"
+			)
+			```
+		lineageTag: d40d0618-4ccd-4bf6-b3a8-1f69e97c3d13
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column waittime = IF('Hospital ER_Data'[Patient Waittime]<=30,"Within Target","Target Miss")
+		lineageTag: 47f4bd0f-aa8a-451d-9717-1b6e7e5d3d4c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Admission Hour' = HOUR('Hospital ER_Data'[Patient Admission Date])
+		formatString: 0
+		lineageTag: f19ff784-ac08-46c0-9716-5d99aa3b0618
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Waittime Interval' =
+			SWITCH(
+			    TRUE(),
+			    'Hospital ER_Data'[Admission Hour]<2,"00-02",
+			    'Hospital ER_Data'[Admission Hour]<4,"03-04",
+			    'Hospital ER_Data'[Admission Hour]<6,"05-06",
+			    'Hospital ER_Data'[Admission Hour]<8,"07-08",
+			    'Hospital ER_Data'[Admission Hour]<10,"09-10",
+			    'Hospital ER_Data'[Admission Hour]<12,"11-12",
+			    'Hospital ER_Data'[Admission Hour]<14,"13-14",
+			    'Hospital ER_Data'[Admission Hour]<16,"15-16",
+			    'Hospital ER_Data'[Admission Hour]<18,"17-18",
+			    'Hospital ER_Data'[Admission Hour]<20,"19-20",
+			    'Hospital ER_Data'[Admission Hour]<22,"21-22",
+			    'Hospital ER_Data'[Admission Hour]<24,"23-24",
+			    "above 24"
+			)
+		lineageTag: 7ac10aba-69af-48e1-b591-fd16c02ddc11
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Hospital ER_Data' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\ASUS\Desktop\Learnby\placement project analytics\Hospital ER Analysis\Hospital ER_Data.csv"),[Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Patient Id", type text}, {"Patient Admission Date", type datetime}, {"Patient First Inital", type text}, {"Patient Last Name", type text}, {"Patient Gender", type text}, {"Patient Age", Int64.Type}, {"Patient Race", type text}, {"Department Referral", type text}, {"Patient Admission Flag", type logical}, {"Patient Satisfaction Score", Int64.Type}, {"Patient Waittime", Int64.Type}, {"Patients CM", Int64.Type}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type", "Patient Full Name", each [Patient First Inital] & " " & [Patient Last Name]),
+				    #"Replaced Value" = Table.ReplaceValue(#"Added Custom","M","Male",Replacer.ReplaceText,{"Patient Gender"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","F","Female",Replacer.ReplaceText,{"Patient Gender"}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Replaced Value1","NC","Other",Replacer.ReplaceText,{"Patient Gender"})
+				in
+				    #"Replaced Value2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

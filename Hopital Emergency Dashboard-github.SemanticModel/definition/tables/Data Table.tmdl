@@ -1,0 +1,66 @@
+table 'Data Table'
+	lineageTag: 24eb003a-6432-4cbd-9613-a7f27d92d98c
+
+	column Date
+		formatString: Long Date
+		lineageTag: 80bd5b31-ed53-445d-95ce-a5785314d721
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		variation Variation
+			isDefault
+			relationship: e804497b-6760-4b95-9a29-e133ddf6eb67
+			defaultHierarchy: LocalDateTable_42e638d1-94b8-459c-bb49-a3d396ad8ea0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month Name' = FORMAT('Data Table'[Date],"mmm")
+		lineageTag: 46651e4f-b44b-4b97-b67c-afdcb3512019
+		summarizeBy: none
+		sortByColumn: 'Month Number'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year = YEAR('Data Table'[Date])
+		formatString: 0
+		lineageTag: 9df9dd45-67a7-4f21-b487-5c224de3a9c6
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month & Year' = 'Data Table'[Month Name] & " " & 'Data Table'[Year]
+		lineageTag: 5135e584-df05-4a83-8c3f-ac151904f54f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number' = MONTH('Data Table'[Date])
+		formatString: 0
+		lineageTag: a9ae4701-5264-42bf-87d8-84b6b5eb28cd
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day Name' = FORMAT('Data Table'[Date],"DDD")
+		lineageTag: f9ee5ccb-c8e4-4f8f-ae35-a1630c32546b
+		summarizeBy: none
+		sortByColumn: weekday
+
+		annotation SummarizationSetBy = Automatic
+
+	column weekday = WEEKDAY('Data Table'[Date],2)
+		formatString: 0
+		lineageTag: 5b937dd4-4633-413a-a0fc-70770905071f
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Data Table' = calculated
+		mode: import
+		source = CALENDAR(MIN('Hospital ER_Data'[Patient Admission Date]),MAX('Hospital ER_Data'[Patient Admission Date]))
+
+	annotation PBI_Id = 0548db2f4790426db13302b3ad537b1d
+

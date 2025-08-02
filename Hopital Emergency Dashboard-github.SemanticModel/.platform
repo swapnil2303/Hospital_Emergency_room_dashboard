@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Hopital Emergency Dashboard-github"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "39281386-80f7-437c-9004-b0aeb3f0e99e"
+  }
+}

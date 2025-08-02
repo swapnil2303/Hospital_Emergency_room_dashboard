@@ -1,0 +1,1094 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"type\":2,\"version\":\"5.59\"}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}],\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Github49893966553132096.png",
+            "path": "Github49893966553132096.png",
+            "type": 100
+          },
+          {
+            "name": "Patient12422655058564602.png",
+            "path": "Patient12422655058564602.png",
+            "type": 100
+          },
+          {
+            "name": "avg_wait_time08888427600326587.png",
+            "path": "avg_wait_time08888427600326587.png",
+            "type": 100
+          },
+          {
+            "name": "hospital5957168703579663.png",
+            "path": "hospital5957168703579663.png",
+            "type": 100
+          },
+          {
+            "name": "linkedin9182359657197983.png",
+            "path": "linkedin9182359657197983.png",
+            "type": 100
+          },
+          {
+            "name": "patient_reference39195329381626953.png",
+            "path": "patient_reference39195329381626953.png",
+            "type": 100
+          },
+          {
+            "name": "satisfaction_score10444170495429128.png",
+            "path": "satisfaction_score10444170495429128.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"85D\"}}}}}]}}",
+      "displayName": "Consilidated VIew",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1400.00,
+      "name": "42048f0349ef5327d6b4",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"046a5a679731d59719c2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":744.2294934055144,\"y\":489.812382241329,\"z\":23000,\"width\":285.32760130562855,\"height\":118.88650054401188,\"tabOrder\":23000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Admission Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Admission Status\"},\"Name\":\"Hospital ER_Data.Admission Status\",\"NativeReferenceName\":\"Admission Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"40L\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#41A4FF'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 118.89,
+          "width": 285.33,
+          "x": 744.23,
+          "y": 489.81,
+          "z": 23000.00
+        },
+        {
+          "config": "{\"name\":\"0ad4b8962ab3284b53b0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":83.22055038080832,\"z\":3000,\"width\":370.9258816973171,\"height\":59.44325027200594,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"CONSOLIDATED VIEW\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"28pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.44,
+          "width": 370.93,
+          "x": 311.48,
+          "y": 83.22,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"22460bee267eb2a5f26c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1307.2759309569299,\"y\":285.3276013056285,\"z\":16000,\"width\":435.1245919910835,\"height\":125,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.Satisfaction Score\"}],\"Category\":[{\"queryRef\":\"Data Table.Month Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"},\"Name\":\"Hospital ER_Data.Satisfaction Score\",\"NativeReferenceName\":\"Satisfaction Score\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Data Table.Month Name\",\"NativeReferenceName\":\"Month Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Sum(Hospital ER_Data.Patient Waittime)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Satisfaction Score\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.4}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 125.00,
+          "width": 435.12,
+          "x": 1307.28,
+          "y": 285.33,
+          "z": 16000.00
+        },
+        {
+          "config": "{\"name\":\"2e39a8edc45a9016ddf3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":699.0526231987899,\"y\":175.95202080513758,\"z\":37000,\"width\":87.97601040256879,\"height\":83.22055038080832,\"tabOrder\":37000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Patient12422655058564602.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 87.98,
+          "x": 699.05,
+          "y": 175.95,
+          "z": 37000.00
+        },
+        {
+          "config": "{\"name\":\"2f155481a1f38a0862d3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1811.830268290741,\"y\":175.95202080513758,\"z\":19000,\"width\":349.52631159939494,\"height\":47.55460021760476,\"tabOrder\":19000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"No. of Patients Reffered\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 349.53,
+          "x": 1811.83,
+          "y": 175.95,
+          "z": 19000.00
+        },
+        {
+          "config": "{\"name\":\"34649c48d6f26a9e7ff7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1003.4020645914603,\"y\":461.2796221107661,\"z\":29000,\"width\":546.8779025024547,\"height\":268.6834912294669,\"tabOrder\":28000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.waittime\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"waittime\"},\"Name\":\"Hospital ER_Data.waittime\",\"NativeReferenceName\":\"waittime\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Target Miss'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Within Target'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"slices\":[{\"properties\":{\"innerRadiusRatio\":{\"expr\":{\"Literal\":{\"Value\":\"69L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% of patient seen within 30 Min'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.68,
+          "width": 546.88,
+          "x": 1003.40,
+          "y": 461.28,
+          "z": 29000.00
+        },
+        {
+          "config": "{\"name\":\"3476e469dc45ea6c9540\",\"layouts\":[{\"id\":0,\"position\":{\"x\":998.6466045696999,\"y\":1058.0898548417058,\"z\":34000,\"width\":551.6333625242152,\"height\":323.3712814797123,\"tabOrder\":33000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.Patient Race\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Race\"},\"Name\":\"Hospital ER_Data.Patient Race\",\"NativeReferenceName\":\"Patient Race\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"35L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 323.37,
+          "width": 551.63,
+          "x": 998.65,
+          "y": 1058.09,
+          "z": 34000.00
+        },
+        {
+          "config": "{\"name\":\"35b5ce410b7003bfc910\",\"layouts\":[{\"id\":0,\"position\":{\"x\":986.7579545152987,\"y\":1041.445744765544,\"z\":33000,\"width\":601.5656927527001,\"height\":340.015391555874,\"tabOrder\":32000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 601.57,
+          "x": 986.76,
+          "y": 1041.45,
+          "z": 33000.00
+        },
+        {
+          "config": "{\"name\":\"3c10cc5ee1a97f58523d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":42.79914019584428,\"y\":447.0132420454847,\"z\":42000,\"width\":228.26208104450282,\"height\":342.39312156675425,\"tabOrder\":42000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"layout\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}}}],\"text\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"selected\"}}],\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'parallelogram'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"48L\"}}},\"parallelogramSlant\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dropShadow\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 342.39,
+          "width": 228.26,
+          "x": 42.80,
+          "y": 447.01,
+          "z": 42000.00
+        },
+        {
+          "config": "{\"name\":\"3d9d4fe30a343ac46825\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1003.8911445479393,\"y\":750.9006859027942,\"z\":31000,\"width\":546.8779025024547,\"height\":268.6834912294669,\"tabOrder\":30000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.Patient Gender\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Gender\"},\"Name\":\"Hospital ER_Data.Patient Gender\",\"NativeReferenceName\":\"Patient Gender\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Target Miss'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Within Target'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Male'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Female'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":-0.25}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Other'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"slices\":[{\"properties\":{\"innerRadiusRatio\":{\"expr\":{\"Literal\":{\"Value\":\"69L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% of patients by Gender'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.68,
+          "width": 546.88,
+          "x": 1003.89,
+          "y": 750.90,
+          "z": 31000.00
+        },
+        {
+          "config": "{\"name\":\"40476aa37cd5f3913d56\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":475.5460021760475,\"z\":22000,\"width\":608.6988827853409,\"height\":147.41926067457473,\"tabOrder\":22000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Hospital ER_Data.Admission Status\",\"active\":true}],\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient1\"},{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Admission Status\"},\"Name\":\"Hospital ER_Data.Admission Status\",\"NativeReferenceName\":\"Admission Status\"},{\"Arithmetic\":{\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}},\"Right\":{\"ScopedEval\":{\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}},\"Scope\":[]}},\"Operator\":3},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"% of Total\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient1\",\"NativeReferenceName\":\"patients\"}]},\"columnProperties\":{\"Hospital ER_Data.No of patient1\":{\"displayName\":\"patients\"},\"Hospital ER_Data.No of patient\":{\"displayName\":\"% of Total\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"gridHorizontalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":-0.5}}}}},\"outlineWeight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}],\"values\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Arial Unicode MS'''\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"columnHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"rowHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"subTotals\":[{\"properties\":{\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"181.02183583911136D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Admission Status\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"100.94786614213153D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient1\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Patients Admission Status'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}}}}],\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Minimal'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 147.42,
+          "width": 608.70,
+          "x": 344.77,
+          "y": 475.55,
+          "z": 22000.00
+        },
+        {
+          "config": "{\"name\":\"41db35ea00734deaa936\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1322.0178860494123,\"y\":183.0852108377783,\"z\":15000,\"width\":385.1922617625985,\"height\":47.55460021760476,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Patients Satisfaction Score\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 385.19,
+          "x": 1322.02,
+          "y": 183.09,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"4b3b627787119d874d41\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1702.4546877902503,\"y\":175.95202080513758,\"z\":39000,\"width\":66.57644030464665,\"height\":83.22055038080832,\"tabOrder\":39000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"satisfaction_score10444170495429128.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 66.58,
+          "x": 1702.45,
+          "y": 175.95,
+          "z": 39000.00
+        },
+        {
+          "config": "{\"name\":\"513f5a5297582a3e95c0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1612.1009473768013,\"y\":815.5613937319215,\"z\":35000,\"width\":603.9434227635804,\"height\":584.9215826765385,\"tabOrder\":35000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Hospital ER_Data.Waittime Interval\",\"active\":true}],\"Columns\":[{\"queryRef\":\"Data Table.Day Name\",\"active\":true}],\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Waittime Interval\"},\"Name\":\"Hospital ER_Data.Waittime Interval\",\"NativeReferenceName\":\"Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Day Name\"},\"Name\":\"Data Table.Day Name\",\"NativeReferenceName\":\"Day Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}]},\"columnProperties\":{\"Hospital ER_Data.Waittime Interval\":{\"displayName\":\"Hours\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridHorizontalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridHorizontalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridVerticalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridVerticalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}}}}],\"values\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"backColorSecondary\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"valuesOnRow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}},{\"properties\":{\"backColor\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#DCEBF9'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#58A8F1'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"metadata\":\"Hospital ER_Data.No of patient\"}}],\"subTotals\":[{\"properties\":{\"columnSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}}}}],\"rowHeaders\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"85.02187180798924D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Mon'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"76.3996213709459D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Tue'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"79.26632122378487D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Wed'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"72.26634906019177D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Thu'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"64.02176959476681D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Fri'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70.02184435931778D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Sat'\"}}}}}]}}],\"columnFormatting\":[{\"properties\":{\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Center'\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient\"}}]}}}",
+          "filters": "[]",
+          "height": 584.92,
+          "width": 603.94,
+          "x": 1612.10,
+          "y": 815.56,
+          "z": 35000.00
+        },
+        {
+          "config": "{\"name\":\"562e3e3b6bb45d4e6019\",\"layouts\":[{\"id\":0,\"position\":{\"x\":332.8822015232333,\"y\":164.0633707507364,\"z\":4000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 332.88,
+          "y": 164.06,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"5b608ece360ad31860a0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":661.0089430247061,\"z\":24000,\"width\":630.098452883263,\"height\":360,\"tabOrder\":24000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 360.00,
+          "width": 630.10,
+          "x": 337.64,
+          "y": 661.01,
+          "z": 24000.00
+        },
+        {
+          "config": "{\"name\":\"68be03d8d62d8a5718ba\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1200.75365549452,\"y\":175.95202080513758,\"z\":38000,\"width\":87.97601040256879,\"height\":83.22055038080832,\"tabOrder\":38000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"avg_wait_time08888427600326587.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 87.98,
+          "x": 1200.75,
+          "y": 175.95,
+          "z": 38000.00
+        },
+        {
+          "config": "{\"name\":\"7fcf21544df1d3a0de9f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1318.8475793682385,\"y\":158.84584063105368,\"z\":13000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 1318.85,
+          "y": 158.85,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"818a3e1b43e80e410cde\",\"layouts\":[{\"id\":0,\"position\":{\"x\":2178.0006899662976,\"y\":166.44110076161664,\"z\":40000,\"width\":73.70963033728736,\"height\":92.73147042432927,\"tabOrder\":40000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"patient_reference39195329381626953.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 73.71,
+          "x": 2178.00,
+          "y": 166.44,
+          "z": 40000.00
+        },
+        {
+          "config": "{\"name\":\"887487fcb40a88e7f380\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":183.0852108377783,\"z\":7000,\"width\":225.88435103362258,\"height\":47.55460021760476,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"No. of Patients\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 225.88,
+          "x": 337.64,
+          "y": 183.09,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"90dc3a2462e4dfab03ba\",\"layouts\":[{\"id\":0,\"position\":{\"x\":989.6247644826583,\"y\":748.522955891914,\"z\":30000,\"width\":600,\"height\":270,\"tabOrder\":31000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 600.00,
+          "x": 989.62,
+          "y": 748.52,
+          "z": 30000.00
+        },
+        {
+          "config": "{\"name\":\"926bd0e057e1ef1596ba\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":1041.445744765544,\"z\":26000,\"width\":630.098452883263,\"height\":340.015391555874,\"tabOrder\":26000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 630.10,
+          "x": 344.77,
+          "y": 1041.45,
+          "z": 26000.00
+        },
+        {
+          "config": "{\"name\":\"a33d7db3f4fe59a9521b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":230.63981105538306,\"z\":5000,\"width\":133.1528806092933,\"height\":85.59828039168856,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 133.15,
+          "x": 344.77,
+          "y": 230.64,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"a3dadf426b517e609bf3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.266380065281426,\"y\":0,\"z\":41000,\"width\":285.32760130562855,\"height\":285.32760130562855,\"tabOrder\":41000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"hospital5957168703579663.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 285.33,
+          "width": 285.33,
+          "x": 14.27,
+          "y": 0.00,
+          "z": 41000.00
+        },
+        {
+          "config": "{\"name\":\"b36feedde7d8c2c2cabf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":836.4853888026432,\"y\":294.83852134914946,\"z\":12000,\"width\":435.1245919910835,\"height\":125,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Avg(Hospital ER_Data.Patient Waittime)\"}],\"Category\":[{\"queryRef\":\"Data Table.Month Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Waittime\"}},\"Function\":1},\"Name\":\"Avg(Hospital ER_Data.Patient Waittime)\",\"NativeReferenceName\":\"Average of Patient Waittime\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Data Table.Month Name\",\"NativeReferenceName\":\"Month Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Sum(Hospital ER_Data.Patient Waittime)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.4}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 125.00,
+          "width": 435.12,
+          "x": 836.49,
+          "y": 294.84,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"b3756a9e88e91648bc8f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1612.1009473768013,\"y\":458.90189209988586,\"z\":32000,\"width\":656.2534830029456,\"height\":922.5592442215323,\"tabOrder\":34000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 922.56,
+          "width": 656.25,
+          "x": 1612.10,
+          "y": 458.90,
+          "z": 32000.00
+        },
+        {
+          "config": "{\"name\":\"b3e338d1207730d45816\",\"layouts\":[{\"id\":0,\"position\":{\"x\":825.8648904457359,\"y\":160.74806817729478,\"z\":9000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 825.86,
+          "y": 160.75,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"be9769711a0923b3cd5a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":989.1356845261789,\"y\":458.90189209988586,\"z\":27000,\"width\":600,\"height\":270,\"tabOrder\":29000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 600.00,
+          "x": 989.14,
+          "y": 458.90,
+          "z": 27000.00
+        },
+        {
+          "config": "{\"name\":\"c0d060ade107ecf0e478\",\"layouts\":[{\"id\":0,\"position\":{\"x\":359.0372316429159,\"y\":1041.445744765544,\"z\":28000,\"width\":589.6770426982989,\"height\":340.015391555874,\"tabOrder\":27000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Department Referral\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Department Referral\"},\"Name\":\"Hospital ER_Data.Department Referral\",\"NativeReferenceName\":\"Department Referral\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"35L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 589.68,
+          "x": 359.04,
+          "y": 1041.45,
+          "z": 28000.00
+        },
+        {
+          "config": "{\"name\":\"c2640a7a9e90f2db5a0d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":2.3777300108802377,\"z\":0,\"width\":311.4826314253111,\"height\":1398.1052463975798,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 1398.11,
+          "width": 311.48,
+          "x": 0.00,
+          "y": 2.38,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"ce929381c63d34603436\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1813.7324232744204,\"y\":285.3276013056285,\"z\":20000,\"width\":435.1245919910835,\"height\":125,\"tabOrder\":20000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patients Referred\"}],\"Category\":[{\"queryRef\":\"Data Table.Month Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"},\"Name\":\"Hospital ER_Data.No of patients Referred\",\"NativeReferenceName\":\"No of patients Referred\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Data Table.Month Name\",\"NativeReferenceName\":\"Month Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patients Referred\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.4}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 125.00,
+          "width": 435.12,
+          "x": 1813.73,
+          "y": 285.33,
+          "z": 20000.00
+        },
+        {
+          "config": "{\"name\":\"d41ede142935d9bc002d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.16208651779317,\"y\":297.2162513600297,\"z\":8000,\"width\":435.1245919910835,\"height\":125,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Data Table.Month Name\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Data Table.Month Name\",\"NativeReferenceName\":\"Month Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.4}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 125.00,
+          "width": 435.12,
+          "x": 337.16,
+          "y": 297.22,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"d47d1efc4b19ace9223e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":844.0941538624844,\"y\":230.63981105538306,\"z\":10000,\"width\":216.37343099010164,\"height\":85.59828039168856,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.Avg Wait Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Avg Wait Time\"},\"Name\":\"Hospital ER_Data.Avg Wait Time\",\"NativeReferenceName\":\"Avg Wait Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Avg Wait Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 216.37,
+          "x": 844.09,
+          "y": 230.64,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"d6611c0295504048dfa8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":2.3777300108802377,\"z\":2000,\"width\":1238.7973356686039,\"height\":92.73147042432927,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"HOSPITAL EMERGENCY ROOM DASHBOARD\",\"textStyle\":{\"fontFamily\":\"Segoe (Bold)\",\"fontSize\":\"44pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 1238.80,
+          "x": 311.48,
+          "y": 2.38,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"d8b45e8b5c2c82b158f2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1681.0551176923282,\"y\":489.812382241329,\"z\":36000,\"width\":534.9892524480534,\"height\":299.59398137090994,\"tabOrder\":36000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Data Table.Day Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Day Name\"},\"Name\":\"Data Table.Day Name\",\"NativeReferenceName\":\"Day Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"50L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'No of patient by Day abd hour'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 299.59,
+          "width": 534.99,
+          "x": 1681.06,
+          "y": 489.81,
+          "z": 36000.00
+        },
+        {
+          "config": "{\"name\":\"dc4a19a5c7967f7b14f7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1322.0178860494123,\"y\":223.50662102274234,\"z\":14000,\"width\":128.39742058753285,\"height\":85.59828039168856,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.Satisfaction Score\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"},\"Name\":\"Hospital ER_Data.Satisfaction Score\",\"NativeReferenceName\":\"Satisfaction Score\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 128.40,
+          "x": 1322.02,
+          "y": 223.51,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"e09d1df62bb4382548c9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1811.830268290741,\"y\":161.68564073985615,\"z\":17000,\"width\":456.52416208900564,\"height\":259.1725711859459,\"tabOrder\":18000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 456.52,
+          "x": 1811.83,
+          "y": 161.69,
+          "z": 17000.00
+        },
+        {
+          "config": "{\"name\":\"e501877230a13539f813\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":661.0089430247061,\"z\":25000,\"width\":603.9434227635804,\"height\":359.0372316429159,\"tabOrder\":25000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Age Group\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Age Group\"},\"Name\":\"Hospital ER_Data.Age Group\",\"NativeReferenceName\":\"Age Group\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Age Group\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"50L\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"legend\":[{\"properties\":{\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 359.04,
+          "width": 603.94,
+          "x": 344.77,
+          "y": 661.01,
+          "z": 25000.00
+        },
+        {
+          "config": "{\"name\":\"ebf97bd73f161a1c123a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1828.4743783669028,\"y\":2.3777300108802377,\"z\":6000,\"width\":442.25778202372425,\"height\":140.28607064193403,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Data Table.Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Data Table.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}}}}]}}}}],\"items\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"header\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"background\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"date\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 140.29,
+          "width": 442.26,
+          "x": 1828.47,
+          "y": 2.38,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"f27bfb17db94813dd73c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":834.5832338189634,\"y\":175.95202080513758,\"z\":11000,\"width\":225.88435103362258,\"height\":47.55460021760476,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Avg wait Time\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 225.88,
+          "x": 834.58,
+          "y": 175.95,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"f7f56305e5a52eb8ee84\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":461.2796221107661,\"z\":21000,\"width\":630,\"height\":177,\"tabOrder\":21000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 177.00,
+          "width": 630.00,
+          "x": 337.64,
+          "y": 461.28,
+          "z": 21000.00
+        },
+        {
+          "config": "{\"name\":\"fd5ea490e25ffc37e4e2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":310.6785708303322,\"y\":2.4657029430978743,\"z\":1000,\"width\":1990,\"height\":140,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 140.00,
+          "width": 1990.00,
+          "x": 310.68,
+          "y": 2.47,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"ff0a86870d938a607a8a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1828.4743783669028,\"y\":223.50662102274234,\"z\":18000,\"width\":159.30791072897594,\"height\":85.59828039168856,\"tabOrder\":17000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patients Referred\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"},\"Name\":\"Hospital ER_Data.No of patients Referred\",\"NativeReferenceName\":\"No of patients Referred\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 159.31,
+          "x": 1828.47,
+          "y": 223.51,
+          "z": 18000.00
+        }
+      ],
+      "width": 2300.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"85D\"}}}}}]}}",
+      "displayName": "Monthly VIew",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1400.00,
+      "name": "7757680d40d512dbd234",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"06f885f5f0ba6e501173\",\"layouts\":[{\"id\":0,\"position\":{\"x\":986.7579545152987,\"y\":1041.445744765544,\"z\":35000,\"width\":601.5656927527001,\"height\":340.015391555874,\"tabOrder\":34000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 601.57,
+          "x": 986.76,
+          "y": 1041.45,
+          "z": 35000.00
+        },
+        {
+          "config": "{\"name\":\"0985e4aa8acf3760636e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":73.70963033728736,\"y\":1264.9523657882864,\"z\":48002,\"width\":130.77515059841306,\"height\":116.50877053313165,\"tabOrder\":48002}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Github49893966553132096.png\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'WebUrl'\"}}},\"webUrl\":{\"expr\":{\"Literal\":{\"Value\":\"'https://github.com/swapnil2303'\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 116.51,
+          "width": 130.78,
+          "x": 73.71,
+          "y": 1264.95,
+          "z": 48002.00
+        },
+        {
+          "config": "{\"name\":\"11f7b65a0d13432b48f9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":183.0852108377783,\"z\":8000,\"width\":225.88435103362258,\"height\":47.55460021760476,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"No. of Patients\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 225.88,
+          "x": 337.64,
+          "y": 183.09,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"217cf3911983577e69cf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":589.6770426982989,\"y\":78.46509035904785,\"z\":10000,\"width\":218.75116100098188,\"height\":64.19871029376642,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Min(Data Table.Month & Year)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month & Year\"}},\"Function\":3},\"Name\":\"Min(Data Table.Month & Year)\",\"NativeReferenceName\":\"First Month & Year\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Bold'', wf_segoe-ui_bold, helvetica, arial, sans-serif'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"28D\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":-0.5}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.20,
+          "width": 218.75,
+          "x": 589.68,
+          "y": 78.47,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"26d4146d3a75311402c7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1322.0178860494123,\"y\":183.0852108377783,\"z\":17000,\"width\":385.1922617625985,\"height\":47.55460021760476,\"tabOrder\":17000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Patients Satisfaction Score\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 385.19,
+          "x": 1322.02,
+          "y": 183.09,
+          "z": 17000.00
+        },
+        {
+          "config": "{\"name\":\"2d4abdf2916a3b5e348b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":42.79914019584428,\"y\":447.0132420454847,\"z\":44000,\"width\":228.26208104450282,\"height\":342.39312156675425,\"tabOrder\":44000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"layout\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}}}],\"text\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"selected\"}}],\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'parallelogram'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"48L\"}}},\"parallelogramSlant\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dropShadow\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 342.39,
+          "width": 228.26,
+          "x": 42.80,
+          "y": 447.01,
+          "z": 44000.00
+        },
+        {
+          "config": "{\"name\":\"34e24fef5b0356be441e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":834.5832338189634,\"y\":175.95202080513758,\"z\":13000,\"width\":225.88435103362258,\"height\":47.55460021760476,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Avg wait Time\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 225.88,
+          "x": 834.58,
+          "y": 175.95,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"379751b9d62faebcda46\",\"layouts\":[{\"id\":0,\"position\":{\"x\":359.0372316429159,\"y\":1041.445744765544,\"z\":30000,\"width\":589.6770426982989,\"height\":340.015391555874,\"tabOrder\":29000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Department Referral\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Department Referral\"},\"Name\":\"Hospital ER_Data.Department Referral\",\"NativeReferenceName\":\"Department Referral\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"35L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 589.68,
+          "x": 359.04,
+          "y": 1041.45,
+          "z": 30000.00
+        },
+        {
+          "config": "{\"name\":\"45f0e787dd57f5d3d961\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1318.8475793682385,\"y\":158.84584063105368,\"z\":15000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 1318.85,
+          "y": 158.85,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"4ab77bb2ce16ea3431b9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1322.0178860494123,\"y\":223.50662102274234,\"z\":16000,\"width\":128.39742058753285,\"height\":85.59828039168856,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.Satisfaction Score\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"},\"Name\":\"Hospital ER_Data.Satisfaction Score\",\"NativeReferenceName\":\"Satisfaction Score\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 128.40,
+          "x": 1322.02,
+          "y": 223.51,
+          "z": 16000.00
+        },
+        {
+          "config": "{\"name\":\"4ac3bb6b96b666a77ca9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":661.0089430247061,\"z\":27000,\"width\":603.9434227635804,\"height\":359.0372316429159,\"tabOrder\":27000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Age Group\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Age Group\"},\"Name\":\"Hospital ER_Data.Age Group\",\"NativeReferenceName\":\"Age Group\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Age Group\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"11D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"50L\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"legend\":[{\"properties\":{\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 359.04,
+          "width": 603.94,
+          "x": 344.77,
+          "y": 661.01,
+          "z": 27000.00
+        },
+        {
+          "config": "{\"name\":\"536be64d1c6c4ebc58e9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":2.3777300108802377,\"z\":0,\"width\":311.4826314253111,\"height\":1398.1052463975798,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 1398.11,
+          "width": 311.48,
+          "x": 0.00,
+          "y": 2.38,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"57f3caa4640e9c51e96c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":80.84282036992808,\"y\":1143.6881352333944,\"z\":48001,\"width\":114.13104052225141,\"height\":92.73147042432927,\"tabOrder\":48001}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"linkedin9182359657197983.png\"}}}}}]},\"vcObjects\":{\"visualLink\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"type\":{\"expr\":{\"Literal\":{\"Value\":\"'WebUrl'\"}}},\"webUrl\":{\"expr\":{\"Literal\":{\"Value\":\"'https://www.linkedin.com/in/swapnil-jaiswal-062aa964/'\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 114.13,
+          "x": 80.84,
+          "y": 1143.69,
+          "z": 48001.00
+        },
+        {
+          "config": "{\"name\":\"5b780f48c963e7f5c146\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1811.830268290741,\"y\":266.3057612185866,\"z\":22000,\"width\":435.1245919910835,\"height\":145.04153066369452,\"tabOrder\":22000}}],\"singleVisual\":{\"visualType\":\"areaChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patients Referred\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0},{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"},\"Name\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"NativeReferenceName\":\"Date Day\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"},\"Name\":\"Hospital ER_Data.No of patients Referred\",\"NativeReferenceName\":\"No of patients Referred\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patients Referred\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 145.04,
+          "width": 435.12,
+          "x": 1811.83,
+          "y": 266.31,
+          "z": 22000.00
+        },
+        {
+          "config": "{\"name\":\"5dac0edfee92a870ccd4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":335.25993153411355,\"y\":278.1944112729878,\"z\":9000,\"width\":435.1245919910835,\"height\":145.04153066369452,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"areaChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0},{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"},\"Name\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"NativeReferenceName\":\"Date Day\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 145.04,
+          "width": 435.12,
+          "x": 335.26,
+          "y": 278.19,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"69ff4df3da2fa09e3976\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":83.22055038080832,\"z\":3000,\"width\":278.1944112729878,\"height\":59.44325027200594,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"MONTHLY View\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"28pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.44,
+          "width": 278.19,
+          "x": 311.48,
+          "y": 83.22,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"6a6c01898cd72dc9e016\",\"layouts\":[{\"id\":0,\"position\":{\"x\":699.0526231987899,\"y\":175.95202080513758,\"z\":39000,\"width\":87.97601040256879,\"height\":83.22055038080832,\"tabOrder\":39000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Patient12422655058564602.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 87.98,
+          "x": 699.05,
+          "y": 175.95,
+          "z": 39000.00
+        },
+        {
+          "config": "{\"name\":\"6ab1036de0c0d2bff71e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":834.5832338189634,\"y\":275.8166812621076,\"z\":14000,\"width\":435.1245919910835,\"height\":145.04153066369452,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"areaChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(Hospital ER_Data.Patient Waittime)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0},{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"},\"Name\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"NativeReferenceName\":\"Date Day\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Waittime\"}},\"Function\":1},\"Name\":\"Sum(Hospital ER_Data.Patient Waittime)\",\"NativeReferenceName\":\"Average of Patient Waittime\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Sum(Hospital ER_Data.Patient Waittime)\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 145.04,
+          "width": 435.12,
+          "x": 834.58,
+          "y": 275.82,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"6b8f221898a166cb6b02\",\"layouts\":[{\"id\":0,\"position\":{\"x\":998.6466045696999,\"y\":1058.0898548417058,\"z\":36000,\"width\":551.6333625242152,\"height\":323.3712814797123,\"tabOrder\":35000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.Patient Race\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Race\"},\"Name\":\"Hospital ER_Data.Patient Race\",\"NativeReferenceName\":\"Patient Race\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"35L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 323.37,
+          "width": 551.63,
+          "x": 998.65,
+          "y": 1058.09,
+          "z": 36000.00
+        },
+        {
+          "config": "{\"name\":\"6c0cd9180ec8b506ba89\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1811.830268290741,\"y\":161.68564073985615,\"z\":19000,\"width\":456.52416208900564,\"height\":259.1725711859459,\"tabOrder\":20000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 456.52,
+          "x": 1811.83,
+          "y": 161.69,
+          "z": 19000.00
+        },
+        {
+          "config": "{\"name\":\"765832de9b7f859c5eb4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":661.0089430247061,\"z\":26000,\"width\":630.098452883263,\"height\":360,\"tabOrder\":26000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 360.00,
+          "width": 630.10,
+          "x": 337.64,
+          "y": 661.01,
+          "z": 26000.00
+        },
+        {
+          "config": "{\"name\":\"7c8d6378692f799dc6a0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":1041.445744765544,\"z\":28000,\"width\":630.098452883263,\"height\":340.015391555874,\"tabOrder\":28000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 340.02,
+          "width": 630.10,
+          "x": 344.77,
+          "y": 1041.45,
+          "z": 28000.00
+        },
+        {
+          "config": "{\"name\":\"8482e2106e28cbd8e4d8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":337.63766154499376,\"y\":461.2796221107661,\"z\":23000,\"width\":630,\"height\":177,\"tabOrder\":23000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 177.00,
+          "width": 630.00,
+          "x": 337.64,
+          "y": 461.28,
+          "z": 23000.00
+        },
+        {
+          "config": "{\"name\":\"854de34db71a4ab55a4a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1200.75365549452,\"y\":175.95202080513758,\"z\":40000,\"width\":87.97601040256879,\"height\":83.22055038080832,\"tabOrder\":40000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"avg_wait_time08888427600326587.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 87.98,
+          "x": 1200.75,
+          "y": 175.95,
+          "z": 40000.00
+        },
+        {
+          "config": "{\"name\":\"8b9e5d842a9916441a11\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1702.4546877902503,\"y\":175.95202080513758,\"z\":41000,\"width\":66.57644030464665,\"height\":83.22055038080832,\"tabOrder\":41000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"satisfaction_score10444170495429128.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 83.22,
+          "width": 66.58,
+          "x": 1702.45,
+          "y": 175.95,
+          "z": 41000.00
+        },
+        {
+          "config": "{\"name\":\"8d164ba827dcad25214a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1003.8911445479393,\"y\":750.9006859027942,\"z\":33000,\"width\":546.8779025024547,\"height\":268.6834912294669,\"tabOrder\":32000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.Patient Gender\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Gender\"},\"Name\":\"Hospital ER_Data.Patient Gender\",\"NativeReferenceName\":\"Patient Gender\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Target Miss'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Within Target'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Male'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Female'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":4,\"Percent\":-0.25}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"Patient Gender\"}},\"Right\":{\"Literal\":{\"Value\":\"'Other'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"slices\":[{\"properties\":{\"innerRadiusRatio\":{\"expr\":{\"Literal\":{\"Value\":\"69L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% of patients by Gender'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.68,
+          "width": 546.88,
+          "x": 1003.89,
+          "y": 750.90,
+          "z": 33000.00
+        },
+        {
+          "config": "{\"name\":\"8f6ab42d9766124aa49e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":2.3777300108802377,\"z\":2000,\"width\":1238.7973356686039,\"height\":92.73147042432927,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"HOSPITAL EMERGENCY ROOM DASHBOARD\",\"textStyle\":{\"fontFamily\":\"Segoe (Bold)\",\"fontSize\":\"44pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 1238.80,
+          "x": 311.48,
+          "y": 2.38,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"90f6e38d35e57632f753\",\"layouts\":[{\"id\":0,\"position\":{\"x\":310.6785708303322,\"y\":2.4657029430978743,\"z\":1000,\"width\":1990,\"height\":140,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 140.00,
+          "width": 1990.00,
+          "x": 310.68,
+          "y": 2.47,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"91c875fae5199dd81381\",\"layouts\":[{\"id\":0,\"position\":{\"x\":989.1356845261789,\"y\":458.90189209988586,\"z\":29000,\"width\":600,\"height\":270,\"tabOrder\":31000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 600.00,
+          "x": 989.14,
+          "y": 458.90,
+          "z": 29000.00
+        },
+        {
+          "config": "{\"name\":\"91f32f33badd8054aad2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1612.1009473768013,\"y\":458.90189209988586,\"z\":34000,\"width\":656.2534830029456,\"height\":922.5592442215323,\"tabOrder\":36000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 922.56,
+          "width": 656.25,
+          "x": 1612.10,
+          "y": 458.90,
+          "z": 34000.00
+        },
+        {
+          "config": "{\"name\":\"967bf710281e28375874\",\"layouts\":[{\"id\":0,\"position\":{\"x\":332.8822015232333,\"y\":164.0633707507364,\"z\":4000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 332.88,
+          "y": 164.06,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"9da0afb5d97480067599\",\"layouts\":[{\"id\":0,\"position\":{\"x\":744.2294934055144,\"y\":489.812382241329,\"z\":25000,\"width\":285.32760130562855,\"height\":118.88650054401188,\"tabOrder\":25000}}],\"singleVisual\":{\"visualType\":\"barChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Hospital ER_Data.Admission Status\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Admission Status\"},\"Name\":\"Hospital ER_Data.Admission Status\",\"NativeReferenceName\":\"Admission Status\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"40L\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#41A4FF'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 118.89,
+          "width": 285.33,
+          "x": 744.23,
+          "y": 489.81,
+          "z": 25000.00
+        },
+        {
+          "config": "{\"name\":\"a0db1c5af40baf1701bb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1828.4743783669028,\"y\":223.50662102274234,\"z\":20000,\"width\":106.9978504896107,\"height\":85.59828039168856,\"tabOrder\":19000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patients Referred\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"},\"Name\":\"Hospital ER_Data.No of patients Referred\",\"NativeReferenceName\":\"No of patients Referred\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patients Referred\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 107.00,
+          "x": 1828.47,
+          "y": 223.51,
+          "z": 20000.00
+        },
+        {
+          "config": "{\"name\":\"ab44a3071c7e6edf7174\",\"layouts\":[{\"id\":0,\"position\":{\"x\":825.8648904457359,\"y\":160.74806817729478,\"z\":11000,\"width\":455,\"height\":259.1725711859459,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"8L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 259.17,
+          "width": 455.00,
+          "x": 825.86,
+          "y": 160.75,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"b21f5aba133a71bd0866\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1305.3737759732505,\"y\":266.3057612185866,\"z\":18000,\"width\":435.1245919910835,\"height\":145.04153066369452,\"tabOrder\":18000}}],\"singleVisual\":{\"visualType\":\"areaChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"active\":true}],\"Y\":[{\"queryRef\":\"Hospital ER_Data.Satisfaction Score\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0},{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"},\"Name\":\"Data Table.Date.Variation.Date Hierarchy.Day\",\"NativeReferenceName\":\"Date Day\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Satisfaction Score\"},\"Name\":\"Hospital ER_Data.Satisfaction Score\",\"NativeReferenceName\":\"Satisfaction Score\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"HierarchyLevel\":{\"Expression\":{\"Hierarchy\":{\"Expression\":{\"PropertyVariationSource\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Name\":\"Variation\",\"Property\":\"Date\"}},\"Hierarchy\":\"Date Hierarchy\"}},\"Level\":\"Day\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridlineShow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Sum(Hospital ER_Data.Patient Waittime)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Satisfaction Score\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 145.04,
+          "width": 435.12,
+          "x": 1305.37,
+          "y": 266.31,
+          "z": 18000.00
+        },
+        {
+          "config": "{\"name\":\"beaba67348eaaf561c3c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1735.7429079425735,\"y\":28.532760130562853,\"z\":6000,\"width\":218.75116100098188,\"height\":85.59828039168856,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Data Table.Year\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Year\"},\"Name\":\"Data Table.Year\",\"NativeReferenceName\":\"Year\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Year\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]}}}}],\"items\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"header\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"background\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 218.75,
+          "x": 1735.74,
+          "y": 28.53,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"c4d655e6483e1a14291f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1612.1009473768013,\"y\":815.5613937319215,\"z\":37000,\"width\":603.9434227635804,\"height\":584.9215826765385,\"tabOrder\":37000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Hospital ER_Data.Waittime Interval\",\"active\":true}],\"Columns\":[{\"queryRef\":\"Data Table.Day Name\",\"active\":true}],\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Waittime Interval\"},\"Name\":\"Hospital ER_Data.Waittime Interval\",\"NativeReferenceName\":\"Hours\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Day Name\"},\"Name\":\"Data Table.Day Name\",\"NativeReferenceName\":\"Day Name\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}]},\"columnProperties\":{\"Hospital ER_Data.Waittime Interval\":{\"displayName\":\"Hours\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"gridHorizontal\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridHorizontalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridHorizontalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridVerticalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridVerticalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}}}}],\"values\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"18D\"}}},\"backColorSecondary\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"valuesOnRow\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}},{\"properties\":{\"backColor\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#DCEBF9'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#58A8F1'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"metadata\":\"Hospital ER_Data.No of patient\"}}],\"subTotals\":[{\"properties\":{\"columnSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}}}}],\"rowHeaders\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"85.02187180798924D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Mon'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"76.3996213709459D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Tue'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"79.26632122378487D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Wed'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"72.26634906019177D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Thu'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"64.02176959476681D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Fri'\"}}}}}]}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"70.02184435931778D\"}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Data Table\"}},\"Property\":\"Day Name\"}},\"Right\":{\"Literal\":{\"Value\":\"'Sat'\"}}}}}]}}],\"columnFormatting\":[{\"properties\":{\"alignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Center'\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient\"}}]}}}",
+          "filters": "[]",
+          "height": 584.92,
+          "width": 603.94,
+          "x": 1612.10,
+          "y": 815.56,
+          "z": 37000.00
+        },
+        {
+          "config": "{\"name\":\"c5579987edc0b4e2d65a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1681.0551176923282,\"y\":489.812382241329,\"z\":38000,\"width\":534.9892524480534,\"height\":299.59398137090994,\"tabOrder\":38000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Data Table.Day Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0},{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Day Name\"},\"Name\":\"Data Table.Day Name\",\"NativeReferenceName\":\"Day Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showGradientLegend\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"50L\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"labelColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"showAxisTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'No of patient by Day abd hour'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 299.59,
+          "width": 534.99,
+          "x": 1681.06,
+          "y": 489.81,
+          "z": 38000.00
+        },
+        {
+          "config": "{\"name\":\"c8590cf54338e8bf8fc1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":7.133190032640713,\"y\":962.9806544064962,\"z\":48000,\"width\":299.59398137090994,\"height\":180.70748082689806,\"tabOrder\":46000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Developed by\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"Swapnil Jaiswal\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"28pt\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"Ph: 9503869953\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"18pt\"}}],\"horizontalTextAlignment\":\"center\"},{\"textRuns\":[{\"value\":\"\"}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 180.71,
+          "width": 299.59,
+          "x": 7.13,
+          "y": 962.98,
+          "z": 48000.00
+        },
+        {
+          "config": "{\"name\":\"d5c2c80cf623c6b0a6de\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.266380065281426,\"y\":0,\"z\":43000,\"width\":285.32760130562855,\"height\":285.32760130562855,\"tabOrder\":43000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"hospital5957168703579663.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 285.33,
+          "width": 285.33,
+          "x": 14.27,
+          "y": 0.00,
+          "z": 43000.00
+        },
+        {
+          "config": "{\"name\":\"dbd57d19e5d529c753ea\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":475.5460021760475,\"z\":24000,\"width\":608.6988827853409,\"height\":147.41926067457473,\"tabOrder\":24000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Hospital ER_Data.Admission Status\",\"active\":true}],\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient1\"},{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Admission Status\"},\"Name\":\"Hospital ER_Data.Admission Status\",\"NativeReferenceName\":\"Admission Status\"},{\"Arithmetic\":{\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}},\"Right\":{\"ScopedEval\":{\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}},\"Scope\":[]}},\"Operator\":3},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"% of Total\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient1\",\"NativeReferenceName\":\"patients\"}]},\"columnProperties\":{\"Hospital ER_Data.No of patient1\":{\"displayName\":\"patients\"},\"Hospital ER_Data.No of patient\":{\"displayName\":\"% of Total\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"gridHorizontalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":-0.5}}}}},\"outlineWeight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}}}],\"values\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Arial Unicode MS'''\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"columnHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"rowHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"13D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"subTotals\":[{\"properties\":{\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"181.02183583911136D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Admission Status\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"100.94786614213153D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.No of patient1\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Patients Admission Status'\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}}}}],\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Minimal'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 147.42,
+          "width": 608.70,
+          "x": 344.77,
+          "y": 475.55,
+          "z": 24000.00
+        },
+        {
+          "config": "{\"name\":\"dc994b1153d53608a4fb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":844.0941538624844,\"y\":230.63981105538306,\"z\":12000,\"width\":216.37343099010164,\"height\":85.59828039168856,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.Avg Wait Time\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Avg Wait Time\"},\"Name\":\"Hospital ER_Data.Avg Wait Time\",\"NativeReferenceName\":\"Avg Wait Time\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Avg Wait Time\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 216.37,
+          "x": 844.09,
+          "y": 230.64,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"debd6375b418f08f41ae\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1003.4020645914603,\"y\":461.2796221107661,\"z\":31000,\"width\":546.8779025024547,\"height\":268.6834912294669,\"tabOrder\":30000}}],\"singleVisual\":{\"visualType\":\"donutChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}],\"Category\":[{\"queryRef\":\"Hospital ER_Data.waittime\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"waittime\"},\"Name\":\"Hospital ER_Data.waittime\",\"NativeReferenceName\":\"waittime\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"legend\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"showTitle\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"12D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"No of patient\"}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#1E8EED'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Target Miss'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#0D6ABF'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Hospital ER_Data\"}},\"Property\":\"waittime\"}},\"Right\":{\"Literal\":{\"Value\":\"'Within Target'\"}}}}}]}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}},{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":1,\"Percent\":0.1}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}]}}],\"slices\":[{\"properties\":{\"innerRadiusRatio\":{\"expr\":{\"Literal\":{\"Value\":\"69L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambria'\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% of patient seen within 30 Min'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.68,
+          "width": 546.88,
+          "x": 1003.40,
+          "y": 461.28,
+          "z": 31000.00
+        },
+        {
+          "config": "{\"name\":\"dffa173e3827b9a65707\",\"layouts\":[{\"id\":0,\"position\":{\"x\":344.77085157763446,\"y\":230.63981105538306,\"z\":5000,\"width\":106.9978504896107,\"height\":85.59828039168856,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.No of patient\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"},\"Name\":\"Hospital ER_Data.No of patient\",\"NativeReferenceName\":\"No of patient\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"No of patient\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 107.00,
+          "x": 344.77,
+          "y": 230.64,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"eb6f8f19bd36763037dc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":2178.0006899662976,\"y\":166.44110076161664,\"z\":42000,\"width\":73.70963033728736,\"height\":92.73147042432927,\"tabOrder\":42000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"patient_reference39195329381626953.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 73.71,
+          "x": 2178.00,
+          "y": 166.44,
+          "z": 42000.00
+        },
+        {
+          "config": "{\"name\":\"ee0a7f03fae6b6f0fbab\",\"layouts\":[{\"id\":0,\"position\":{\"x\":989.6247644826583,\"y\":748.522955891914,\"z\":32000,\"width\":600,\"height\":270,\"tabOrder\":33000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangleRounded'\"}}},\"rectangleRoundedCurve\":{\"expr\":{\"Literal\":{\"Value\":\"5L\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}},\"selector\":{\"id\":\"default\"}}],\"outline\":[{\"properties\":{\"lineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":-0.1}}}}},\"weight\":{\"expr\":{\"Literal\":{\"Value\":\"2D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 270.00,
+          "width": 600.00,
+          "x": 989.62,
+          "y": 748.52,
+          "z": 32000.00
+        },
+        {
+          "config": "{\"name\":\"f72417755ca5931b9eb0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1975.8936390414776,\"y\":28.532760130562853,\"z\":7000,\"width\":218.75116100098188,\"height\":85.59828039168856,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Data Table.Month Name\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"},\"Name\":\"Data Table.Month Name\",\"NativeReferenceName\":\"Month Name\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Month Name\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Feb'\"}}]]}}}]}}}}],\"header\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}}}}],\"items\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"titleWrap\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}],\"border\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 85.60,
+          "width": 218.75,
+          "x": 1975.89,
+          "y": 28.53,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"f8275ad1192be4805b5d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1811.830268290741,\"y\":175.95202080513758,\"z\":21000,\"width\":349.52631159939494,\"height\":47.55460021760476,\"tabOrder\":21000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"No. of Patients Reffered\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\",\"color\":\"#999999\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 47.55,
+          "width": 349.53,
+          "x": 1811.83,
+          "y": 175.95,
+          "z": 21000.00
+        }
+      ],
+      "width": 2300.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"85D\"}}}}}]}}",
+      "displayName": "Patient Details",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1400.00,
+      "name": "830c1ac4d895c074bbf9",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"0776030240b20b738bd6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.266380065281426,\"y\":0,\"z\":5000,\"width\":285.32760130562855,\"height\":285.32760130562855,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"hospital5957168703579663.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 285.33,
+          "width": 285.33,
+          "x": 14.27,
+          "y": 0.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"16b9c0bbf735011b43b9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311,\"y\":142,\"width\":1989,\"height\":1258,\"z\":6000,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Hospital ER_Data.Patient Id\"},{\"queryRef\":\"Hospital ER_Data.Patient Full Name\"},{\"queryRef\":\"Hospital ER_Data.Patient Gender\"},{\"queryRef\":\"Sum(Hospital ER_Data.Patient Age)\"},{\"queryRef\":\"Hospital ER_Data.Pateint Admin Date\"},{\"queryRef\":\"Hospital ER_Data.Patient Race\"},{\"queryRef\":\"Sum(Hospital ER_Data.Patient Waittime)\"},{\"queryRef\":\"Hospital ER_Data.Department Referral\"},{\"queryRef\":\"Hospital ER_Data.Admission Status\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"h\",\"Entity\":\"Hospital ER_Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Id\"},\"Name\":\"Hospital ER_Data.Patient Id\",\"NativeReferenceName\":\"Patient Id\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Full Name\"},\"Name\":\"Hospital ER_Data.Patient Full Name\",\"NativeReferenceName\":\"Patient Name\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Gender\"},\"Name\":\"Hospital ER_Data.Patient Gender\",\"NativeReferenceName\":\"Patient Gender\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Age\"}},\"Function\":0},\"Name\":\"Sum(Hospital ER_Data.Patient Age)\",\"NativeReferenceName\":\"Patient Age\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Pateint Admin Date\"},\"Name\":\"Hospital ER_Data.Pateint Admin Date\",\"NativeReferenceName\":\"Pateint Admin Date\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Race\"},\"Name\":\"Hospital ER_Data.Patient Race\",\"NativeReferenceName\":\"Patient Race\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Patient Waittime\"}},\"Function\":0},\"Name\":\"Sum(Hospital ER_Data.Patient Waittime)\",\"NativeReferenceName\":\"Patient Waittime\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Department Referral\"},\"Name\":\"Hospital ER_Data.Department Referral\",\"NativeReferenceName\":\"Department Referral\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"h\"}},\"Property\":\"Admission Status\"},\"Name\":\"Hospital ER_Data.Admission Status\",\"NativeReferenceName\":\"Admission Status\"}]},\"columnProperties\":{\"Hospital ER_Data.Patient Full Name\":{\"displayName\":\"Patient Name\"},\"Sum(Hospital ER_Data.Patient Age)\":{\"displayName\":\"Patient Age\"},\"Sum(Hospital ER_Data.Patient Waittime)\":{\"displayName\":\"Patient Waittime\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"gridHorizontalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridVertical\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"gridHorizontalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}},\"gridVerticalColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"gridVerticalWeight\":{\"expr\":{\"Literal\":{\"Value\":\"10D\"}}}}}],\"values\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}}}}],\"columnHeaders\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}}}}],\"total\":[{\"properties\":{\"totals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"columnWidth\":[{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"156.26638023191404D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Patient Id\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"340.9104868338758D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Pateint Admin Date\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"247.66596020832307D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Patient Race\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"235.64410347417146D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Department Referral\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"205.5327680011315D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Admission Status\"}},{\"properties\":{\"value\":{\"expr\":{\"Literal\":{\"Value\":\"212.4214036318189D\"}}}},\"selector\":{\"metadata\":\"Hospital ER_Data.Patient Full Name\"}}]},\"vcObjects\":{\"stylePreset\":[{\"properties\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Minimal'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 1258.00,
+          "width": 1989.00,
+          "x": 311.00,
+          "y": 142.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"2c633aceec40eec2a4c4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":310.6785708303322,\"y\":2.4657029430978743,\"z\":1000,\"width\":1990,\"height\":140,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 140.00,
+          "width": 1990.00,
+          "x": 310.68,
+          "y": 2.47,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"3c285e3fb336e082b74b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1828.4743783669028,\"y\":2.3777300108802377,\"z\":4000,\"width\":442.25778202372425,\"height\":140.28607064193403,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Data Table.Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Data Table.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}}}}]}}}}],\"items\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"header\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"background\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"date\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 140.29,
+          "width": 442.26,
+          "x": 1828.47,
+          "y": 2.38,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"843f75ab9551d79443cd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":2.3777300108802377,\"z\":2000,\"width\":1238.7973356686039,\"height\":92.73147042432927,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"HOSPITAL EMERGENCY ROOM DASHBOARD\",\"textStyle\":{\"fontFamily\":\"Segoe (Bold)\",\"fontSize\":\"44pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 1238.80,
+          "x": 311.48,
+          "y": 2.38,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"851e9bb2b6b4ab452541\",\"layouts\":[{\"id\":0,\"position\":{\"x\":42.79914019584428,\"y\":447.0132420454847,\"z\":7000,\"width\":228.26208104450282,\"height\":342.39312156675425,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"layout\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}}}],\"text\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"selected\"}}],\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'parallelogram'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"48L\"}}},\"parallelogramSlant\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dropShadow\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 342.39,
+          "width": 228.26,
+          "x": 42.80,
+          "y": 447.01,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"b739efc216b99411fccd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":83.22055038080832,\"z\":3000,\"width\":370.9258816973171,\"height\":59.44325027200594,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"PATIENT DETAILS\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"28pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.44,
+          "width": 370.93,
+          "x": 311.48,
+          "y": 83.22,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"e7896d2a3c7ac36a00bf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":2.3777300108802377,\"z\":0,\"width\":311.4826314253111,\"height\":1398.1052463975798,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 1398.11,
+          "width": 311.48,
+          "x": 0.00,
+          "y": 2.38,
+          "z": 0.00
+        }
+      ],
+      "width": 2300.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#A0D1FF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"85D\"}}}}}]}}",
+      "displayName": "KEY TAKEAWAYS",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 1400.00,
+      "name": "dd51e5931d7d56654161",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1f08d363e4c0ba528fb8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":14.266380065281426,\"y\":0,\"z\":5000,\"width\":285.32760130562855,\"height\":285.32760130562855,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"image\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"imageUrl\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"hospital5957168703579663.png\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 285.33,
+          "width": 285.33,
+          "x": 14.27,
+          "y": 0.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"2724d47101bb97bc6a0e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":2.3777300108802377,\"z\":2000,\"width\":1238.7973356686039,\"height\":92.73147042432927,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"HOSPITAL EMERGENCY ROOM DASHBOARD\",\"textStyle\":{\"fontFamily\":\"Segoe (Bold)\",\"fontSize\":\"44pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.73,
+          "width": 1238.80,
+          "x": 311.48,
+          "y": 2.38,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"3f709593b41bef4a5dfb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":320.9935514688321,\"z\":6003,\"width\":1959.249528965316,\"height\":1079.489424939628,\"tabOrder\":6003}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"The Patient Wait time and Satisfaction:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"The average wait time was approximately \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"35.3 Mins\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\".\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" The average satisfaction score was \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"4.99 out of 10\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\", suggesting moderate satisfaction and highlighting areas for improving patient experiences.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Departmental referrals:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"A significant number of patients \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"(\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\"5400\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\")\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" did not required referrals. Among those referred, the most common were \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"General Practice (1840 cases)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" and \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"Orthopedics (995 cases)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\", followed by Physiotherapy (276 cases) and Cardiology (248 cases).\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Peak Busy Period:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"The busiest days were \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"Saturdays (1377 Patients)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" and \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"Tuesdays (1318 Patients)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\". The busiest hours were \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"7pm, 1pm, and 11 pm\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" indicating need of more staff during these periods.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Patient demographics:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"Age Group: \",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"Adults (30 - 39 years)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" formed a large group (1200 patients), followed by young adults (20 - 29) with 1188 patients.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Race Distribution:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"The largest racial group was \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"White (2571)\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\", followed by African American (1951), multi racial (1557), and Asian (1060) patients.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Admission Pattern:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"Nearly half of the patients \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"(\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\"4612\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\")\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" were admitted, while rest \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\"(\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\"4606\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\")\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#41a4ff\"}},{\"value\":\" were treated and released.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"\"}]},{\"textRuns\":[{\"value\":\"Summary:\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}},{\"value\":\" \",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"The dataset reveals high patient volumes, moderate satisfaction levels and common referrals to general practice and orthopedics. Saturdays and late night to early mornings hours are particularly busy. It also shows patient's race with nearly equal number of admitted and non admitted patients. These insights can help optimize resource allocation and improve patient care in emergency room.\",\"textStyle\":{\"fontFamily\":\"inherit\",\"fontSize\":\"24pt\",\"color\":\"#3c4043\"}}]},{\"textRuns\":[{\"value\":\"\"}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 1079.49,
+          "width": 1959.25,
+          "x": 311.48,
+          "y": 320.99,
+          "z": 6003.00
+        },
+        {
+          "config": "{\"name\":\"46d5de06eedb4036a8ec\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":254.41711116418543,\"z\":6002,\"width\":1959.249528965316,\"height\":66.57644030464665,\"tabOrder\":6002}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"The emergency room dataset, covering a period of 19 months, record a total of 9,216 unique patients.\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"24pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 66.58,
+          "width": 1959.25,
+          "x": 311.48,
+          "y": 254.42,
+          "z": 6002.00
+        },
+        {
+          "config": "{\"name\":\"49f97204be334aee7bc7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":142.66380065281427,\"z\":6001,\"width\":570.6552026112571,\"height\":142.66380065281427,\"tabOrder\":6001}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Descriptive Analysis\",\"textStyle\":{\"fontFamily\":\"Segoe UI Semibold\",\"fontSize\":\"32pt\"}}]},{\"textRuns\":[{\"value\":\"[{April 2023 - October 2024}]\",\"textStyle\":{\"fontFamily\":\"Segoe UI Semibold\",\"fontSize\":\"28pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 142.66,
+          "width": 570.66,
+          "x": 311.48,
+          "y": 142.66,
+          "z": 6001.00
+        },
+        {
+          "config": "{\"name\":\"6cd6906645a39cd0446b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":310.6785708303322,\"y\":2.4657029430978743,\"z\":1000,\"width\":1990,\"height\":140,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 140.00,
+          "width": 1990.00,
+          "x": 310.68,
+          "y": 2.47,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"74eda149c78ef045fce3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":42.79914019584428,\"y\":447.0132420454847,\"z\":6000,\"width\":228.26208104450282,\"height\":342.39312156675425,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"pageNavigator\",\"drillFilterOtherVisuals\":true,\"objects\":{\"layout\":[{\"properties\":{\"orientation\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"cellPadding\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}}}],\"text\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"15D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"default\"}},{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}},\"selector\":{\"id\":\"selected\"}}],\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'parallelogram'\"}}},\"roundEdge\":{\"expr\":{\"Literal\":{\"Value\":\"48L\"}}},\"parallelogramSlant\":{\"expr\":{\"Literal\":{\"Value\":\"13L\"}}}},\"selector\":{\"id\":\"default\"}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"dropShadow\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 342.39,
+          "width": 228.26,
+          "x": 42.80,
+          "y": 447.01,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"85f9453f6e5d13f29074\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1828.4743783669028,\"y\":2.3777300108802377,\"z\":4000,\"width\":442.25778202372425,\"height\":140.28607064193403,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Data Table.Date\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"},\"Name\":\"Data Table.Date\",\"NativeReferenceName\":\"Date\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"startDate\":{\"expr\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}},\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Between'\"}}}}}],\"selection\":[{\"properties\":{\"strictSingleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"d\",\"Entity\":\"Data Table\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"d\"}},\"Property\":\"Date\"}},\"Right\":{\"Literal\":{\"Value\":\"datetime'2023-04-01T00:00:00'\"}}}}}]}}}}],\"items\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"16D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"header\":[{\"properties\":{\"fontFamily\":{\"expr\":{\"Literal\":{\"Value\":\"'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'\"}}},\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"14D\"}}},\"background\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"date\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"17D\"}}},\"bold\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"100D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 140.29,
+          "width": 442.26,
+          "x": 1828.47,
+          "y": 2.38,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"d82b6720f27ea016ce5b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":2.3777300108802377,\"z\":0,\"width\":311.4826314253111,\"height\":1398.1052463975798,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"shape\",\"drillFilterOtherVisuals\":true,\"objects\":{\"shape\":[{\"properties\":{\"tileShape\":{\"expr\":{\"Literal\":{\"Value\":\"'rectangle'\"}}}}}],\"rotation\":[{\"properties\":{\"shapeAngle\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"fill\":[{\"properties\":{\"fillColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#70BBFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"50D\"}}}},\"selector\":{\"id\":\"default\"}}]}},\"howCreated\":\"InsertVisualButton\"}",
+          "filters": "[]",
+          "height": 1398.11,
+          "width": 311.48,
+          "x": 0.00,
+          "y": 2.38,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"fa3d3c33da665e2a0a51\",\"layouts\":[{\"id\":0,\"position\":{\"x\":311.4826314253111,\"y\":83.22055038080832,\"z\":3000,\"width\":370.9258816973171,\"height\":59.44325027200594,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"KEY TAKEAWAYS\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontFamily\":\"Candara\",\"fontSize\":\"28pt\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 59.44,
+          "width": 370.93,
+          "x": 311.48,
+          "y": 83.22,
+          "z": 3000.00
+        }
+      ],
+      "width": 2300.00
+    }
+  ]
+}
